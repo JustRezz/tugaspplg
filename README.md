@@ -1,2 +1,0 @@
-# tugaspplg
-tugas pplg gais
